@@ -1,0 +1,24 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Nishu Kumari
+Roll Number: 2601010209
+Date: Thu Dec  3 08:41:54 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU Model: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+Number of Cores: 2
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 3.7Gi
+Used Memory: 402Mi
+
+---------- TOP 3 PROCESSES BY CPU ----------
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     53 systemd-journal  0.0
+     93 systemd-udevd    0.0
+
+==========================================
+Report generated successfully.
+==========================================
