@@ -1,0 +1,57 @@
+===== ls -la ~ =====
+total 68
+drwxr-x--- 8 nishu_kr nishu_kr 4096 Dec  3 07:56 .
+drwxr-xr-x 3 root     root     4096 Oct 31 09:35 ..
+-rw------- 1 nishu_kr nishu_kr 6845 Nov 22 15:48 .bash_history
+-rw-r--r-- 1 nishu_kr nishu_kr  220 Oct 31 09:35 .bash_logout
+-rw-r--r-- 1 nishu_kr nishu_kr 3771 Oct 31 09:35 .bashrc
+drwxr-x--- 4 nishu_kr nishu_kr 4096 Oct 31 09:39 .cache
+drwxr-x--- 4 nishu_kr nishu_kr 4096 Oct 31 13:27 .config
+-rw-r--r-- 1 nishu_kr nishu_kr   63 Dec  3 07:56 .gitconfig
+-rw------- 1 nishu_kr nishu_kr   20 Dec  3 07:56 .lesshst
+drwx------ 3 nishu_kr nishu_kr 4096 Oct 31 14:24 .local
+-rw-rw-r-- 1 nishu_kr nishu_kr    0 Dec  3 07:40 .motd_shown
+-rw-r--r-- 1 nishu_kr nishu_kr  807 Oct 31 09:35 .profile
+drwxr-xr-x 2 nishu_kr nishu_kr 4096 Oct 31 14:54 cse103_backups
+drwxr-xr-x 3 nishu_kr nishu_kr 4096 Oct 31 11:22 cse103_lab
+drwxr-xr-x 8 nishu_kr nishu_kr 4096 Dec  3 07:45 developer-portfolio
+-rw-r--r-- 1 nishu_kr nishu_kr 5645 Nov 22 14:04 users.json
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.3  24244 15488 ?        Ss   07:40   0:01 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  07:40   0:00 /init
+root           3  0.0  0.0   3680  2216 hvc0     S+   07:40   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  07:40   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          53  0.0  0.4  66804 16460 ?        S<s  07:40   0:00 /usr/lib/systemd/systemd-journald
+systemd+      84  0.0  0.3  22416 14492 ?        Ss   07:40   0:00 /usr/lib/systemd/systemd-resolved
+root          93  0.0  0.3  34676 11988 ?        Ss   07:40   0:00 /usr/lib/systemd/systemd-udevd
+root         119  0.0  0.0   2888  2076 ?        Ss   07:40   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         131  0.0  0.0   4472  3204 ?        Ss   07:40   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         475G  135G  341G  29% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            1.9G   36K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  496K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             475G  135G  341G  29% /mnt/c
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           379M   12K  379M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       399Mi       3.1Gi       4.1Mi       275Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
