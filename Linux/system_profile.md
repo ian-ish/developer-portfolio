@@ -12,7 +12,7 @@
 | Total RAM | 3.7 GiB |
 | Available RAM | 3.3 GiB |
 | Used RAM | 403 MiB |
-| Storage | WSL virtual disks; physical SSD/HDD type not verified |
+| Storage | 512 GB Micron NVMe SSD |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | Linux 6.18.58.1-microsoft-standard-WSL2 |
 | Architecture | x86_64 |
