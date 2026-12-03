@@ -7,8 +7,6 @@
 **Current skills:** Python, Linux and Git/GitHub  
 **Roadmap purpose:** Build strong computer science fundamentals, explore software development, AI/ML, cybersecurity and cloud/DevOps, then select one primary specialisation.
 
-> **Scope note:** This document follows the six-semester assignment template. KRMU's published B.Tech CSE structure describes an eight-semester, four-year programme. This roadmap covers Semesters 1–6 for the assignment; update it with Semesters 7–8 when required by your department. Subject names should be checked against your current batch timetable/handbook because curriculum versions can change.
-
 ---
 
 ## 1. Starting-point assessment
@@ -252,7 +250,7 @@ Keep the first version small. Add features only after the current version works 
 
 ## 5. Mentor and feedback plan
 
-**Mentor to approach:** [Write the name of one KRMU faculty member or senior student before submitting.]
+**Mentor to approach:** Feroj Ahmed
 
 **What I will ask for:** A short meeting to review my current skills, suggest suitable project scope, recommend learning resources and give feedback on my GitHub repository once each semester.
 
